@@ -1,0 +1,7 @@
+Bem-Vindo a AmandaStore wiki!
+
+AmandaStore é um projeto de e-commerce desenvolvido com .NET, sendo uma grande loja virtual.
+
+O projeto está em andamento e logo terá novas adições.
+
+Na aplicação temos as rotas de Cliente, Produto, Identidade, e após as controllers de cada item serem chamadas, repassarão os dados para as camadas exteriores (appService, Service e repositorys), simulando uma arquitetura Cebola.
